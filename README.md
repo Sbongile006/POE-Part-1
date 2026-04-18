@@ -147,7 +147,7 @@ Thandis-Bakery/│├── index.html├── about.html├── products.htm
 🚀How to Run the Project
 
 
-Download or clone the project folder here: 
+Download or clone the project folder here: https://github.com/Sbongile006/POE-Part-1.git
 
 
 Open the folder
